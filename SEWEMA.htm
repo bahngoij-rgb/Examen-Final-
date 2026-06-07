@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>SEWEMA</title>
+     <link rel="stylesheet"href="style.css">
+    
+</head >
+    <div class="P1">
+        <h1>SEWEMA</h1>
+        <nav>
+           
+         <img src="logo1.png" alt="">
+           <div class="menu">
+                <ul>
+                <li>   <a href="#home"> Home</a></li>
+                <li>  <a href="#Excercice 1"> Excercice 1</a></li>
+                <li>  <a href="#Exercice 2">Exercice 2</a></li>
+                </ul>
+            </div>
+                <h2>Présentation de SEWEMA</h2>
+                <p>SEWEMA est un centre de formation numérique qui est poopulaire grace aux meilleurs cours qu'ils donne</p>
+        </nav>
+          <section>
+                <article class="question">
+                    <h2>Question de cours</h2>
+                    <p>Qu'est ce qu'un développement Web</p>
+                    <h2> UNE GALERIE DE 3 IMAGES</h2>
+                        <div class="photo">
+                           <img src="Flag_of_Benin.svg.png" alt="svg.png">
+                        
+                                
+                                   <img src="file_0000000033b8724689cc103b402cb412 (1).png" alt="">
+                                
+                        
+                                   <img src="logo1.png" alt="">
+                        </div>
+                </article>
+            </section>
+        <footer>
+           <p>SEWEMA EST LE MEILLEUR CENTRE DE FORMATION</p>  
+        </footer>
+
+
+      QUESTION DU COURS:
+      <p>un tableau à deux colonne</p>
+       <table border="1" cellpadding="5" cellspacing="0">
+        
+        <caption> <h1>Un tableau  </h1> </caption>
+        
+        
+        
+        <caption> <h1>un tableau à deux colonne </h1> </caption>
+        
+            <tr>
+                <th>Question </th>
+                <th>Réponses </th> 
+            </tr>
+                <tr>
+                    <td > Donnez la structure  de base<br> d' un document HTML5</td>
+                    <td>
+                        <ul>
+                        <li>!DOCTYPE html</li>
+                        <li>head......./head></li>
+                        </ul>
+                    </td>
+                </tr>
+                   <tr>
+                        <td>A quoi sert  la propriété CSS:display:flex</td> 
+                        <td >Elle sert à créer un conteneur flexible (flexbox).<br>Cela permet d'organiser facilement les à l'intérieur en ligne ou en colonne
+                            avec un<br> bon controle de l'alignement et de l'espacement.
+                        </td>
+                    </tr>
+                        <tr>
+                         <td>Citer trois balises HTML utilisées dans les formulairs</td>
+                          <td>
+                              <ul>
+                                <li>form</li>
+                                <li>input</li>
+                                <li>label</li>
+                             </ul>
+                           </td>
+                        </tr>
+                            <tr>
+                                <td>Que produit le code suivant:<h1 style="color:red">Bienvenue</h1></td>
+                                <td>Il affiche le mot "Bienvenue"<br>en gros tritre (niveau 1) et en couleur rouge</td>
+                            </tr>
+                                <tr>
+                                    <td>Expliquer la difference entre id et class</td>
+                                    <td>
+                                        <ul>
+                                            <li>id:c'est un identifiant unique sur toute la page<br> (on ne peut l'utiliser qu'une fois</li>
+                                            <li>class:Peut être utiliser sur plusieurs éléments pour leur appliquer le même style</li>
+                                        </ul>
+                                   </td>
+                                </tr>
+                                    <tr>
+                                        <td>Quelle propriété CSS permet de:<br>
+                                            a)changer la couleur du texte?
+                                            b) changer la couleur de fond?
+                                        </td>
+                                        <td>a)color<br>b)background-color</td>
+                                    </tr> 
+                                        <tr>
+                                            <td>A quoi sert l'attribut href dans une balise a ?</td>
+                                            <td>Il sert à définir le lien de destination d'un hyerlien.</td>
+                                        </tr>
+                                            <tr>
+                                                <td>Différence entre balise block et inline.Donner un exemple</td>
+                                                <td> Une balise block occcupe toute la longeur de la ligne .Exemple div <br>Une balise inline occupe  seulement l'espace 
+                                                nécessaire.Exemple:span</td>
+                                            </tr>
+                                                <tr>
+                                                    <td> Quel est le role des balises html;head;body ?</td>
+                                                    <td> html contient toute la page HTML .<br>head  contient les informations du document.<br> body contient le contenu visible de la page.</td>
+                                                </tr>
+                                                    <tr>
+                                                        <td>Définissez HTML et CSS</td>
+                                                        <td>HTML est un langage de structure des pages web.<br>CSS est un langage utilisé pour la mise en forme et le disign des pages web.   </td>
+                                                    </tr>
+            
+         </div>    
+            
+        
+            
+    <body>
+        
+    <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+    </html>
